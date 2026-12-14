@@ -11,3 +11,7 @@ Buse Nur Kara tarafından MRF Mermer için hazırlanmış sosyal medya videolar�
 | [Kafe masaları](kafe-masalari.mp4) | Karşılaştırma | 21 sn | Aynı kafe, tek fark masalar: ahşap mı, mermer mi? |
 
 Videolardaki görseller yapay zekâ ile hazırlanmıştır. Buradaki dosyalar web için küçültülmüş kopyalardır.
+
+**Excel takip sistemi:** Mermer montajlarının maliyet ve kâr takibi için hazırlanan [Excel dosyası](MRF_MERMER_Montaj_Takip.xlsx). Dosya boş şablondur, müşteri verisi içermez.
+
+**Tanıtım sayfası:** https://buse-nur-kara.github.io/mrf-mermer-dijital-pazarlama/
